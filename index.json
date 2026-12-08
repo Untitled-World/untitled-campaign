@@ -3,7 +3,7 @@
   "name": "untitled-campaign",
   "kind": "campaign",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T09:53:20.732481+00:00",
+  "updatedAt": "2026-12-08T04:00:59.855198+09:00",
   "bundleCount": 11,
   "fileCount": 5059,
   "totalBytes": 28571497,
@@ -17,12 +17,13 @@
       "height": 76
     },
     {
-      "path": "friend_invitation/bg_campaign_02.png",
+      "path": "friend_invitation/bg_campaign_02-2.png",
       "bundleName": "campaign/friend_invitation",
       "sha256": "eeac99a49eea1fe5603a180df05ff4b71d22bf9d66e900e530fba462bd0a339c",
       "size": 368140,
       "width": 1704,
-      "height": 824
+      "height": 824,
+      "sourceName": "bg_campaign_02"
     },
     {
       "path": "friend_invitation/bg_campaign_01.png",
@@ -41,12 +42,13 @@
       "height": 344
     },
     {
-      "path": "friend_invitation/bg_campaign_02-2.png",
+      "path": "friend_invitation/bg_campaign_02.png",
       "bundleName": "campaign/friend_invitation",
       "sha256": "81f08d5cd3641bd32437fc2599c76e4e85c82f1e3aa6d1c39903b4a9959a9b76",
       "size": 368086,
       "width": 1704,
-      "height": 824
+      "height": 824,
+      "sourceName": "bg_campaign_02-2"
     },
     {
       "path": "friend_invitation/icon_clearbonus_01.png",
@@ -57,12 +59,13 @@
       "height": 344
     },
     {
-      "path": "friend_invitation/icon_clearbonus_04.png",
+      "path": "friend_invitation/icon_clearbonus_04-2.png",
       "bundleName": "campaign/friend_invitation",
       "sha256": "76cd15fc4082155a4c21b76d7f1c968e9a9d9e031fbc17a2b326f238620d04a5",
       "size": 34178,
       "width": 320,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_04"
     },
     {
       "path": "friend_invitation/FOT-RodinNTLGPro-DB SDF_Base Atlas.png",
@@ -89,12 +92,13 @@
       "height": 76
     },
     {
-      "path": "friend_invitation/icon_clearbonus_01_2.png",
+      "path": "friend_invitation/icon_clearbonus_01_2-2.png",
       "bundleName": "campaign/friend_invitation",
       "sha256": "d13afa1ad0de6f42b8324a13914b4c9049580bf630211fd659cd20ca40603574",
       "size": 34867,
       "width": 352,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_01_2"
     },
     {
       "path": "friend_invitation/badge_wh.png",
@@ -145,12 +149,13 @@
       "height": 344
     },
     {
-      "path": "friend_invitation/icon_clearbonus_04-2.png",
+      "path": "friend_invitation/icon_clearbonus_04.png",
       "bundleName": "campaign/friend_invitation",
       "sha256": "e3d04a11400b54bf247ae42c7c636412ab41e8f7f3a193ebe454efece29d79cb",
       "size": 34114,
       "width": 320,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_04-2"
     },
     {
       "path": "friend_invitation/icon_clearbonus_05-2.png",
@@ -201,12 +206,13 @@
       "height": 76
     },
     {
-      "path": "friend_invitation/icon_clearbonus_01_2-2.png",
+      "path": "friend_invitation/icon_clearbonus_01_2.png",
       "bundleName": "campaign/friend_invitation",
       "sha256": "35ccf1781329a9173653ef8cb235709152bbd5958e01e6f5ac07a08d6feb3918",
       "size": 34798,
       "width": 352,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_01_2-2"
     },
     {
       "path": "friend_invitation_3rd_anniv/btn_difficulty_expert_on.png",
@@ -449,12 +455,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_tab_all_off.png",
+      "path": "friend_invitation_3rd_anniv/icon_tab_all_off-2.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "026fc51ce1c73a0143ac37478ab9c5fc05e3fce0f9999139fd579a630097c815",
       "size": 1139,
       "width": 77,
-      "height": 29
+      "height": 29,
+      "sourceName": "icon_tab_all_off"
     },
     {
       "path": "friend_invitation_3rd_anniv/icon_theaterShop_wh.png",
@@ -1497,12 +1504,13 @@
       "height": 160
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_tab_other_off.png",
+      "path": "friend_invitation_3rd_anniv/icon_tab_other_off-2.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "adec48e367a54c5a069eaed38f3a45d162af25384f5c2a1e3a8d6a04a71bf4d7",
       "size": 1330,
       "width": 82,
-      "height": 30
+      "height": 30,
+      "sourceName": "icon_tab_other_off"
     },
     {
       "path": "friend_invitation_3rd_anniv/label_mark_lock_S_dbl.png",
@@ -1825,12 +1833,13 @@
       "height": 48
     },
     {
-      "path": "friend_invitation_3rd_anniv/bg_campaign_02.png",
+      "path": "friend_invitation_3rd_anniv/bg_campaign_02-2.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "331773343af51cdc3f34de7e52ed92531962f58fd1721289a8074eea95677b9f",
       "size": 244717,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_02"
     },
     {
       "path": "friend_invitation_3rd_anniv/icon_present_h48_wh.png",
@@ -2265,12 +2274,13 @@
       "height": 32
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_virtualCoin.png",
+      "path": "friend_invitation_3rd_anniv/icon_virtualCoin-2.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "f515ebfe3d04dd2db2a563b29ee40205bbb2dc526141a05e2542e46318f897dd",
       "size": 3611,
       "width": 50,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_virtualCoin"
     },
     {
       "path": "friend_invitation_3rd_anniv/icon_prvOpen_wh.png",
@@ -2281,12 +2291,13 @@
       "height": 46
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_coin.png",
+      "path": "friend_invitation_3rd_anniv/icon_coin-2.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "479fbedcd9be28e7dbb2a5e672a948d0aad35dc3bb87c7f795b43ae3970406e9",
       "size": 3278,
       "width": 50,
-      "height": 46
+      "height": 46,
+      "sourceName": "icon_coin"
     },
     {
       "path": "friend_invitation_3rd_anniv/bg_base_shadow_r16-2.png",
@@ -2521,12 +2532,13 @@
       "height": 50
     },
     {
-      "path": "friend_invitation_3rd_anniv/bg_campaign_01.png",
+      "path": "friend_invitation_3rd_anniv/bg_campaign_01-2.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "518c90ad69daa7a9b684e2e757b9e4521c9c2830783b876e70141adf8fbcf865",
       "size": 209391,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01"
     },
     {
       "path": "friend_invitation_3rd_anniv/icon_customprofile_h42_wh.png",
@@ -2801,12 +2813,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_clearbonus_01.png",
+      "path": "friend_invitation_3rd_anniv/icon_clearbonus_01-2.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "1e6ff6a038e35cb83c0f5fc9c07f41df56506176c35cea666fcf020f48279bda",
       "size": 33659,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_01"
     },
     {
       "path": "friend_invitation_3rd_anniv/icon_txt_center_h36_wh.png",
@@ -3105,12 +3118,13 @@
       "height": 40
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_clearbonus_02.png",
+      "path": "friend_invitation_3rd_anniv/icon_clearbonus_02-2.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "b26a6ff506b5223c548bbf6c3536ef2b797faad78ea969eb8aaafdd5c1737f6c",
       "size": 31038,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_02"
     },
     {
       "path": "friend_invitation_3rd_anniv/btn_difficulty_master_off.png",
@@ -3825,12 +3839,13 @@
       "height": 142
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_clearbonus_03.png",
+      "path": "friend_invitation_3rd_anniv/icon_clearbonus_03-2.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "e9fbfbffa45eeed01a25c7bc0c0a67230e03acadba4aeddddb662c923abc3183",
       "size": 27584,
       "width": 352,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_03"
     },
     {
       "path": "friend_invitation_3rd_anniv/icon_change_h50_wh-2.png",
@@ -3857,12 +3872,13 @@
       "height": 64
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_virtualCoin-2.png",
+      "path": "friend_invitation_3rd_anniv/icon_virtualCoin.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "04ff0c7ece1ca4fa98dfcbe0819beb2c9dfa9d639c1cee560787b18ef3a7c1b6",
       "size": 3602,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_virtualCoin-2"
     },
     {
       "path": "friend_invitation_3rd_anniv/btn_home_mysekai-2.png",
@@ -4257,12 +4273,13 @@
       "height": 32
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_clearbonus_01-2.png",
+      "path": "friend_invitation_3rd_anniv/icon_clearbonus_01.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "e5050c1940eb835b342145fcf727643249d43ba7d09ae403b2a07d1334b774d7",
       "size": 33633,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_01-2"
     },
     {
       "path": "friend_invitation_3rd_anniv/icon_scoreRank_s_d.png",
@@ -4497,12 +4514,13 @@
       "height": 144
     },
     {
-      "path": "friend_invitation_3rd_anniv/bg_campaign_01-2.png",
+      "path": "friend_invitation_3rd_anniv/bg_campaign_01.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "e15dc7d1937fd2233742efb8351bd4a4fb6f1a77c1b0ca880a9207b6909d91fa",
       "size": 209325,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01-2"
     },
     {
       "path": "friend_invitation_3rd_anniv/icon_scoreRank_s_b-2.png",
@@ -4801,12 +4819,13 @@
       "height": 48
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_tab_all_off-2.png",
+      "path": "friend_invitation_3rd_anniv/icon_tab_all_off.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "35a338d43bff22c136e0171122e67587235034d37a713493579e614d1b743d7d",
       "size": 1858,
       "width": 112,
-      "height": 112
+      "height": 112,
+      "sourceName": "icon_tab_all_off-2"
     },
     {
       "path": "friend_invitation_3rd_anniv/badge_attention-2.png",
@@ -5833,12 +5852,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_coin-2.png",
+      "path": "friend_invitation_3rd_anniv/icon_coin.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "7c3d3d78a7fd0421e9304b388d5d107ba3c9429a87e0f01c8fb4a6e29fa19d55",
       "size": 3225,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_coin-2"
     },
     {
       "path": "friend_invitation_3rd_anniv/icon_uiNoActive_h32_wh-2.png",
@@ -7033,12 +7053,13 @@
       "height": 52
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_clearbonus_03-2.png",
+      "path": "friend_invitation_3rd_anniv/icon_clearbonus_03.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "d20d6112660e3bc4261be6da807583c3bbe04c30ba24e46d037b5ddf5ede13fb",
       "size": 27565,
       "width": 352,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_03-2"
     },
     {
       "path": "friend_invitation_3rd_anniv/btn_arrow_switching_wh-2.png",
@@ -7161,12 +7182,13 @@
       "height": 40
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_clearbonus_02-2.png",
+      "path": "friend_invitation_3rd_anniv/icon_clearbonus_02.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "1b2919955dbd33889cbe2039e68271b34b16fba0adff06588eccad791f92070b",
       "size": 31013,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_02-2"
     },
     {
       "path": "friend_invitation_3rd_anniv/txt_you_line_wh.png",
@@ -7297,12 +7319,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_3rd_anniv/icon_tab_other_off-2.png",
+      "path": "friend_invitation_3rd_anniv/icon_tab_other_off.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "51d2b7e0baab201348ae1d329ec8f617d1c17c7844c4504b4655fb205c47154b",
       "size": 1984,
       "width": 112,
-      "height": 112
+      "height": 112,
+      "sourceName": "icon_tab_other_off-2"
     },
     {
       "path": "friend_invitation_3rd_anniv/btn_round_h40_wh-2.png",
@@ -7609,12 +7632,13 @@
       "height": 136
     },
     {
-      "path": "friend_invitation_3rd_anniv/bg_campaign_02-2.png",
+      "path": "friend_invitation_3rd_anniv/bg_campaign_02.png",
       "bundleName": "campaign/friend_invitation_3rd_anniv",
       "sha256": "65a1de71c8c1c19fe492aa8245351de4eb70a256da9cd1cd77c8e4e9ece3e88f",
       "size": 244637,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_02-2"
     },
     {
       "path": "friend_invitation_3rd_anniv/balloon_hint_direction_pk-2.png",
@@ -10313,12 +10337,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_4th_anniv/icon_tab_all_off.png",
+      "path": "friend_invitation_4th_anniv/icon_tab_all_off-2.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "026fc51ce1c73a0143ac37478ab9c5fc05e3fce0f9999139fd579a630097c815",
       "size": 1139,
       "width": 77,
-      "height": 29
+      "height": 29,
+      "sourceName": "icon_tab_all_off"
     },
     {
       "path": "friend_invitation_4th_anniv/icon_theaterShop_wh.png",
@@ -11361,12 +11386,13 @@
       "height": 160
     },
     {
-      "path": "friend_invitation_4th_anniv/icon_tab_other_off.png",
+      "path": "friend_invitation_4th_anniv/icon_tab_other_off-2.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "adec48e367a54c5a069eaed38f3a45d162af25384f5c2a1e3a8d6a04a71bf4d7",
       "size": 1330,
       "width": 82,
-      "height": 30
+      "height": 30,
+      "sourceName": "icon_tab_other_off"
     },
     {
       "path": "friend_invitation_4th_anniv/label_mark_lock_S_dbl.png",
@@ -12105,12 +12131,13 @@
       "height": 32
     },
     {
-      "path": "friend_invitation_4th_anniv/icon_virtualCoin.png",
+      "path": "friend_invitation_4th_anniv/icon_virtualCoin-2.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "f515ebfe3d04dd2db2a563b29ee40205bbb2dc526141a05e2542e46318f897dd",
       "size": 3611,
       "width": 50,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_virtualCoin"
     },
     {
       "path": "friend_invitation_4th_anniv/icon_prvOpen_wh.png",
@@ -12121,12 +12148,13 @@
       "height": 46
     },
     {
-      "path": "friend_invitation_4th_anniv/icon_coin.png",
+      "path": "friend_invitation_4th_anniv/icon_coin-2.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "479fbedcd9be28e7dbb2a5e672a948d0aad35dc3bb87c7f795b43ae3970406e9",
       "size": 3278,
       "width": 50,
-      "height": 46
+      "height": 46,
+      "sourceName": "icon_coin"
     },
     {
       "path": "friend_invitation_4th_anniv/bg_base_shadow_r16-2.png",
@@ -12361,12 +12389,13 @@
       "height": 50
     },
     {
-      "path": "friend_invitation_4th_anniv/bg_campaign_01.png",
+      "path": "friend_invitation_4th_anniv/bg_campaign_01-2.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "518c90ad69daa7a9b684e2e757b9e4521c9c2830783b876e70141adf8fbcf865",
       "size": 209391,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01"
     },
     {
       "path": "friend_invitation_4th_anniv/icon_customprofile_h42_wh.png",
@@ -13089,12 +13118,13 @@
       "height": 22
     },
     {
-      "path": "friend_invitation_4th_anniv/bg_campaign_02.png",
+      "path": "friend_invitation_4th_anniv/bg_campaign_02-2.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "70b525ee683aeb8ecc7267a8999c83d0211738abf876d4eab72b63d34c7753d3",
       "size": 249949,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_02"
     },
     {
       "path": "friend_invitation_4th_anniv/icon_change_h50_wh.png",
@@ -13137,12 +13167,13 @@
       "height": 52
     },
     {
-      "path": "friend_invitation_4th_anniv/bg_campaign_01-2.png",
+      "path": "friend_invitation_4th_anniv/bg_campaign_01.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "e15dc7d1937fd2233742efb8351bd4a4fb6f1a77c1b0ca880a9207b6909d91fa",
       "size": 209325,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01-2"
     },
     {
       "path": "friend_invitation_4th_anniv/label_line_m_dbl_yw.png",
@@ -13705,12 +13736,13 @@
       "height": 64
     },
     {
-      "path": "friend_invitation_4th_anniv/icon_virtualCoin-2.png",
+      "path": "friend_invitation_4th_anniv/icon_virtualCoin.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "04ff0c7ece1ca4fa98dfcbe0819beb2c9dfa9d639c1cee560787b18ef3a7c1b6",
       "size": 3602,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_virtualCoin-2"
     },
     {
       "path": "friend_invitation_4th_anniv/btn_home_mysekai-2.png",
@@ -14633,12 +14665,13 @@
       "height": 48
     },
     {
-      "path": "friend_invitation_4th_anniv/icon_tab_all_off-2.png",
+      "path": "friend_invitation_4th_anniv/icon_tab_all_off.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "35a338d43bff22c136e0171122e67587235034d37a713493579e614d1b743d7d",
       "size": 1858,
       "width": 112,
-      "height": 112
+      "height": 112,
+      "sourceName": "icon_tab_all_off-2"
     },
     {
       "path": "friend_invitation_4th_anniv/badge_attention-2.png",
@@ -15681,12 +15714,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_4th_anniv/icon_coin-2.png",
+      "path": "friend_invitation_4th_anniv/icon_coin.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "7c3d3d78a7fd0421e9304b388d5d107ba3c9429a87e0f01c8fb4a6e29fa19d55",
       "size": 3225,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_coin-2"
     },
     {
       "path": "friend_invitation_4th_anniv/icon_uiNoActive_h32_wh-2.png",
@@ -15817,12 +15851,13 @@
       "height": 46
     },
     {
-      "path": "friend_invitation_4th_anniv/icon_clearbonus_04.png",
+      "path": "friend_invitation_4th_anniv/icon_clearbonus_04-2.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "e8753250e36e66e4d6a447a08080fb1b5a7164841a13baf30994787e5073f215",
       "size": 36872,
       "width": 352,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_04"
     },
     {
       "path": "friend_invitation_4th_anniv/bg_base_half_r92_wh-2.png",
@@ -16649,12 +16684,13 @@
       "height": 38
     },
     {
-      "path": "friend_invitation_4th_anniv/bg_campaign_02-2.png",
+      "path": "friend_invitation_4th_anniv/bg_campaign_02.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "77fbcc74e64670097acabcea6813faa140d956b7f21ff12f09e0d42f1c9f969c",
       "size": 249878,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_02-2"
     },
     {
       "path": "friend_invitation_4th_anniv/eff_btn_circle_h80_a70_wh-2.png",
@@ -17137,12 +17173,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_4th_anniv/icon_tab_other_off-2.png",
+      "path": "friend_invitation_4th_anniv/icon_tab_other_off.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "51d2b7e0baab201348ae1d329ec8f617d1c17c7844c4504b4655fb205c47154b",
       "size": 1984,
       "width": 112,
-      "height": 112
+      "height": 112,
+      "sourceName": "icon_tab_other_off-2"
     },
     {
       "path": "friend_invitation_4th_anniv/btn_round_h40_wh-2.png",
@@ -18737,12 +18774,13 @@
       "height": 114
     },
     {
-      "path": "friend_invitation_4th_anniv/icon_clearbonus_04-2.png",
+      "path": "friend_invitation_4th_anniv/icon_clearbonus_04.png",
       "bundleName": "campaign/friend_invitation_4th_anniv",
       "sha256": "58937987bba07df5c6f59104a360f28e9c31e6fd0a5de7cbcdebffc45235062d",
       "size": 36856,
       "width": 352,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_04-2"
     },
     {
       "path": "friend_invitation_4th_anniv/icon_anothercut_h42_wh-2.png",
@@ -20185,12 +20223,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_5th_anniv/icon_tab_all_off.png",
+      "path": "friend_invitation_5th_anniv/icon_tab_all_off-2.png",
       "bundleName": "campaign/friend_invitation_5th_anniv",
       "sha256": "026fc51ce1c73a0143ac37478ab9c5fc05e3fce0f9999139fd579a630097c815",
       "size": 1139,
       "width": 77,
-      "height": 29
+      "height": 29,
+      "sourceName": "icon_tab_all_off"
     },
     {
       "path": "friend_invitation_5th_anniv/icon_theaterShop_wh.png",
@@ -21249,20 +21288,22 @@
       "height": 160
     },
     {
-      "path": "friend_invitation_5th_anniv/bg_campaign_01.png",
+      "path": "friend_invitation_5th_anniv/bg_campaign_01-2.png",
       "bundleName": "campaign/friend_invitation_5th_anniv",
       "sha256": "518c90ad69daa7a9b684e2e757b9e4521c9c2830783b876e70141adf8fbcf865",
       "size": 209391,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01"
     },
     {
-      "path": "friend_invitation_5th_anniv/icon_tab_other_off.png",
+      "path": "friend_invitation_5th_anniv/icon_tab_other_off-2.png",
       "bundleName": "campaign/friend_invitation_5th_anniv",
       "sha256": "adec48e367a54c5a069eaed38f3a45d162af25384f5c2a1e3a8d6a04a71bf4d7",
       "size": 1330,
       "width": 82,
-      "height": 30
+      "height": 30,
+      "sourceName": "icon_tab_other_off"
     },
     {
       "path": "friend_invitation_5th_anniv/label_mark_lock_S_dbl.png",
@@ -21985,12 +22026,13 @@
       "height": 32
     },
     {
-      "path": "friend_invitation_5th_anniv/icon_virtualCoin.png",
+      "path": "friend_invitation_5th_anniv/icon_virtualCoin-2.png",
       "bundleName": "campaign/friend_invitation_5th_anniv",
       "sha256": "f515ebfe3d04dd2db2a563b29ee40205bbb2dc526141a05e2542e46318f897dd",
       "size": 3611,
       "width": 50,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_virtualCoin"
     },
     {
       "path": "friend_invitation_5th_anniv/icon_prvOpen_wh.png",
@@ -22001,12 +22043,13 @@
       "height": 46
     },
     {
-      "path": "friend_invitation_5th_anniv/icon_coin.png",
+      "path": "friend_invitation_5th_anniv/icon_coin-2.png",
       "bundleName": "campaign/friend_invitation_5th_anniv",
       "sha256": "479fbedcd9be28e7dbb2a5e672a948d0aad35dc3bb87c7f795b43ae3970406e9",
       "size": 3278,
       "width": 50,
-      "height": 46
+      "height": 46,
+      "sourceName": "icon_coin"
     },
     {
       "path": "friend_invitation_5th_anniv/bg_base_shadow_r16-2.png",
@@ -22057,12 +22100,13 @@
       "height": 36
     },
     {
-      "path": "friend_invitation_5th_anniv/bg_campaign_02.png",
+      "path": "friend_invitation_5th_anniv/bg_campaign_02-2.png",
       "bundleName": "campaign/friend_invitation_5th_anniv",
       "sha256": "70b525ee683aeb8ecc7267a8999c83d0211738abf876d4eab72b63d34c7753d3",
       "size": 249949,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_02"
     },
     {
       "path": "friend_invitation_5th_anniv/txt_rival_line_wh.png",
@@ -23449,12 +23493,13 @@
       "height": 92
     },
     {
-      "path": "friend_invitation_5th_anniv/bg_campaign_01-2.png",
+      "path": "friend_invitation_5th_anniv/bg_campaign_01.png",
       "bundleName": "campaign/friend_invitation_5th_anniv",
       "sha256": "e15dc7d1937fd2233742efb8351bd4a4fb6f1a77c1b0ca880a9207b6909d91fa",
       "size": 209325,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01-2"
     },
     {
       "path": "friend_invitation_5th_anniv/icon_currentLocation-2.png",
@@ -23569,12 +23614,13 @@
       "height": 64
     },
     {
-      "path": "friend_invitation_5th_anniv/icon_virtualCoin-2.png",
+      "path": "friend_invitation_5th_anniv/icon_virtualCoin.png",
       "bundleName": "campaign/friend_invitation_5th_anniv",
       "sha256": "04ff0c7ece1ca4fa98dfcbe0819beb2c9dfa9d639c1cee560787b18ef3a7c1b6",
       "size": 3602,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_virtualCoin-2"
     },
     {
       "path": "friend_invitation_5th_anniv/btn_home_mysekai-2.png",
@@ -24081,12 +24127,13 @@
       "height": 38
     },
     {
-      "path": "friend_invitation_5th_anniv/bg_campaign_02-2.png",
+      "path": "friend_invitation_5th_anniv/bg_campaign_02.png",
       "bundleName": "campaign/friend_invitation_5th_anniv",
       "sha256": "77fbcc74e64670097acabcea6813faa140d956b7f21ff12f09e0d42f1c9f969c",
       "size": 249878,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_02-2"
     },
     {
       "path": "friend_invitation_5th_anniv/label_line_s_dbl_gn-2.png",
@@ -24521,12 +24568,13 @@
       "height": 48
     },
     {
-      "path": "friend_invitation_5th_anniv/icon_tab_all_off-2.png",
+      "path": "friend_invitation_5th_anniv/icon_tab_all_off.png",
       "bundleName": "campaign/friend_invitation_5th_anniv",
       "sha256": "35a338d43bff22c136e0171122e67587235034d37a713493579e614d1b743d7d",
       "size": 1858,
       "width": 112,
-      "height": 112
+      "height": 112,
+      "sourceName": "icon_tab_all_off-2"
     },
     {
       "path": "friend_invitation_5th_anniv/badge_attention-2.png",
@@ -25585,12 +25633,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_5th_anniv/icon_coin-2.png",
+      "path": "friend_invitation_5th_anniv/icon_coin.png",
       "bundleName": "campaign/friend_invitation_5th_anniv",
       "sha256": "7c3d3d78a7fd0421e9304b388d5d107ba3c9429a87e0f01c8fb4a6e29fa19d55",
       "size": 3225,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_coin-2"
     },
     {
       "path": "friend_invitation_5th_anniv/icon_uiNoActive_h32_wh-2.png",
@@ -27009,12 +27058,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_5th_anniv/icon_tab_other_off-2.png",
+      "path": "friend_invitation_5th_anniv/icon_tab_other_off.png",
       "bundleName": "campaign/friend_invitation_5th_anniv",
       "sha256": "51d2b7e0baab201348ae1d329ec8f617d1c17c7844c4504b4655fb205c47154b",
       "size": 1984,
       "width": 112,
-      "height": 112
+      "height": 112,
+      "sourceName": "icon_tab_other_off-2"
     },
     {
       "path": "friend_invitation_5th_anniv/btn_round_h40_wh-2.png",
@@ -30041,12 +30091,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_tab_all_off.png",
+      "path": "friend_invitation_6th_anniv/icon_tab_all_off-2.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "026fc51ce1c73a0143ac37478ab9c5fc05e3fce0f9999139fd579a630097c815",
       "size": 1139,
       "width": 77,
-      "height": 29
+      "height": 29,
+      "sourceName": "icon_tab_all_off"
     },
     {
       "path": "friend_invitation_6th_anniv/icon_theaterShop_wh.png",
@@ -30953,12 +31004,13 @@
       "height": 116
     },
     {
-      "path": "friend_invitation_6th_anniv/bg_campaign_01.png",
+      "path": "friend_invitation_6th_anniv/bg_campaign_01-2.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "9f9ceb45b26eb60b561bc7e8519e6fa475119191dea29e7ebd79d8cecbd9d00c",
       "size": 209525,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01"
     },
     {
       "path": "friend_invitation_6th_anniv/icon_memberTicket_star4.png",
@@ -31097,12 +31149,13 @@
       "height": 160
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_tab_other_off.png",
+      "path": "friend_invitation_6th_anniv/icon_tab_other_off-2.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "adec48e367a54c5a069eaed38f3a45d162af25384f5c2a1e3a8d6a04a71bf4d7",
       "size": 1330,
       "width": 82,
-      "height": 30
+      "height": 30,
+      "sourceName": "icon_tab_other_off"
     },
     {
       "path": "friend_invitation_6th_anniv/label_mark_lock_S_dbl.png",
@@ -31361,12 +31414,13 @@
       "height": 4
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_clearbonus_01.png",
+      "path": "friend_invitation_6th_anniv/icon_clearbonus_01-2.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "6bd2030b9d1ff2c278fc3c8308c7b53bb33b36bab9e3074d96c05df40c83a157",
       "size": 43447,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_01"
     },
     {
       "path": "friend_invitation_6th_anniv/icon_clear-2.png",
@@ -31849,12 +31903,13 @@
       "height": 32
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_virtualCoin.png",
+      "path": "friend_invitation_6th_anniv/icon_virtualCoin-2.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "f515ebfe3d04dd2db2a563b29ee40205bbb2dc526141a05e2542e46318f897dd",
       "size": 3611,
       "width": 50,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_virtualCoin"
     },
     {
       "path": "friend_invitation_6th_anniv/icon_prvOpen_wh.png",
@@ -31865,12 +31920,13 @@
       "height": 46
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_coin.png",
+      "path": "friend_invitation_6th_anniv/icon_coin-2.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "479fbedcd9be28e7dbb2a5e672a948d0aad35dc3bb87c7f795b43ae3970406e9",
       "size": 3278,
       "width": 50,
-      "height": 46
+      "height": 46,
+      "sourceName": "icon_coin"
     },
     {
       "path": "friend_invitation_6th_anniv/bg_base_shadow_r16-2.png",
@@ -31921,12 +31977,13 @@
       "height": 36
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_clearbonus_04.png",
+      "path": "friend_invitation_6th_anniv/icon_clearbonus_04-2.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "a6992ab1c02f2fdb32eab278553b5ec2ca5433085ab5db73fdaae542fa7dbb72",
       "size": 25740,
       "width": 352,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_04"
     },
     {
       "path": "friend_invitation_6th_anniv/txt_rival_line_wh.png",
@@ -32049,12 +32106,13 @@
       "height": 64
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_clearbonus_02.png",
+      "path": "friend_invitation_6th_anniv/icon_clearbonus_02-2.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "9232aac9e292c412dceec62d62e06d5e8361ddfd3952d5baaac4a7f363fb857f",
       "size": 29845,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_02"
     },
     {
       "path": "friend_invitation_6th_anniv/icon_log_h38_wh.png",
@@ -33417,12 +33475,13 @@
       "height": 64
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_virtualCoin-2.png",
+      "path": "friend_invitation_6th_anniv/icon_virtualCoin.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "04ff0c7ece1ca4fa98dfcbe0819beb2c9dfa9d639c1cee560787b18ef3a7c1b6",
       "size": 3602,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_virtualCoin-2"
     },
     {
       "path": "friend_invitation_6th_anniv/btn_home_mysekai-2.png",
@@ -34361,12 +34420,13 @@
       "height": 48
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_tab_all_off-2.png",
+      "path": "friend_invitation_6th_anniv/icon_tab_all_off.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "35a338d43bff22c136e0171122e67587235034d37a713493579e614d1b743d7d",
       "size": 1858,
       "width": 112,
-      "height": 112
+      "height": 112,
+      "sourceName": "icon_tab_all_off-2"
     },
     {
       "path": "friend_invitation_6th_anniv/badge_attention-2.png",
@@ -35425,12 +35485,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_coin-2.png",
+      "path": "friend_invitation_6th_anniv/icon_coin.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "7c3d3d78a7fd0421e9304b388d5d107ba3c9429a87e0f01c8fb4a6e29fa19d55",
       "size": 3225,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_coin-2"
     },
     {
       "path": "friend_invitation_6th_anniv/icon_uiNoActive_h32_wh-2.png",
@@ -36265,12 +36326,13 @@
       "height": 48
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_clearbonus_01-2.png",
+      "path": "friend_invitation_6th_anniv/icon_clearbonus_01.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "ef0c7efe541d95e7bf343a155d3caaeaa549f4db1ebc3681520209a6db9fe4de",
       "size": 43416,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_01-2"
     },
     {
       "path": "friend_invitation_6th_anniv/icon_itemBonus_h56.png",
@@ -36777,12 +36839,13 @@
       "height": 96
     },
     {
-      "path": "friend_invitation_6th_anniv/bg_campaign_01-2.png",
+      "path": "friend_invitation_6th_anniv/bg_campaign_01.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "2c4b497ddbe5080db3018941013b4b05d20c5ff70432ee9aef8af42ddf672e69",
       "size": 209453,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01-2"
     },
     {
       "path": "friend_invitation_6th_anniv/txt_you_line_wh.png",
@@ -36897,12 +36960,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_tab_other_off-2.png",
+      "path": "friend_invitation_6th_anniv/icon_tab_other_off.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "51d2b7e0baab201348ae1d329ec8f617d1c17c7844c4504b4655fb205c47154b",
       "size": 1984,
       "width": 112,
-      "height": 112
+      "height": 112,
+      "sourceName": "icon_tab_other_off-2"
     },
     {
       "path": "friend_invitation_6th_anniv/btn_round_h40_wh-2.png",
@@ -37673,12 +37737,13 @@
       "height": 62
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_clearbonus_04-2.png",
+      "path": "friend_invitation_6th_anniv/icon_clearbonus_04.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "df4235f847879df0e974e07856d069adb901b13285fc1719aed5680e7c65c15e",
       "size": 25724,
       "width": 352,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_04-2"
     },
     {
       "path": "friend_invitation_6th_anniv/label_mark_property_S_dbl-2.png",
@@ -38025,12 +38090,13 @@
       "height": 112
     },
     {
-      "path": "friend_invitation_6th_anniv/icon_clearbonus_02-2.png",
+      "path": "friend_invitation_6th_anniv/icon_clearbonus_02.png",
       "bundleName": "campaign/friend_invitation_6th_anniv",
       "sha256": "9af1cdfb044a437d90916ded3fe6e120901271aa8ed8bb838411555c9d430762",
       "size": 29816,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_02-2"
     },
     {
       "path": "friend_invitation_6th_anniv/icon_scoreRank_s_c_dgr-2.png",
@@ -39729,12 +39795,13 @@
       "height": 80
     },
     {
-      "path": "friend_invitation_common/bg_base_round_h48_wh.png",
+      "path": "friend_invitation_common/bg_base_round_h48_wh-2.png",
       "bundleName": "campaign/friend_invitation_common",
       "sha256": "da3b6a755e86fd8665c025363988999ba05b6940afbc1db3978b7bada6a7bec9",
       "size": 783,
       "width": 52,
-      "height": 48
+      "height": 48,
+      "sourceName": "bg_base_round_h48_wh"
     },
     {
       "path": "friend_invitation_common/bg_base_wh-2.png",
@@ -39753,12 +39820,13 @@
       "height": 104
     },
     {
-      "path": "friend_invitation_common/bg_base_round_h48_wh-2.png",
+      "path": "friend_invitation_common/bg_base_round_h48_wh.png",
       "bundleName": "campaign/friend_invitation_common",
       "sha256": "ebc63146c5a14f7674ec58ec45962baaa85944b7f1257f5f5d1774074d7c27d3",
       "size": 766,
       "width": 52,
-      "height": 48
+      "height": 48,
+      "sourceName": "bg_base_round_h48_wh-2"
     },
     {
       "path": "friend_invitation_common/btn_round_h80_wh-2.png",
@@ -39769,12 +39837,13 @@
       "height": 96
     },
     {
-      "path": "friend_invitation_memories_lon/bg_campaign_01.png",
+      "path": "friend_invitation_memories_lon/bg_campaign_01-2.png",
       "bundleName": "campaign/friend_invitation_memories_lon",
       "sha256": "b0414ec6d4111bc5a6ad6a96486896c02d6f5adb2d165d8a2c37cef1a4d698fb",
       "size": 236047,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01"
     },
     {
       "path": "friend_invitation_memories_lon/icon_clearbonus_06.png",
@@ -39793,52 +39862,58 @@
       "height": 336
     },
     {
-      "path": "friend_invitation_memories_lon/icon_clearbonus_01.png",
+      "path": "friend_invitation_memories_lon/icon_clearbonus_01-2.png",
       "bundleName": "campaign/friend_invitation_memories_lon",
       "sha256": "a829ba9768aaf3a48bbe6f3ab51cba66b2c2443eeb3f967b9e79762fffd90af0",
       "size": 36516,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_01"
     },
     {
-      "path": "friend_invitation_memories_lon/icon_clearbonus_03.png",
+      "path": "friend_invitation_memories_lon/icon_clearbonus_03-2.png",
       "bundleName": "campaign/friend_invitation_memories_lon",
       "sha256": "11f1d36ff28bff791f97cf24c74c6aa9b7311380fa6af05119e5c389c7028521",
       "size": 26631,
       "width": 264,
-      "height": 338
-    },
-    {
-      "path": "friend_invitation_memories_lon/icon_clearbonus_04.png",
-      "bundleName": "campaign/friend_invitation_memories_lon",
-      "sha256": "ed8a0bd70ac2a3f429076a8c39d3c55c97dc883276fd758dd56d69473995c05c",
-      "size": 42992,
-      "width": 264,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_03"
     },
     {
       "path": "friend_invitation_memories_lon/icon_clearbonus_04-2.png",
       "bundleName": "campaign/friend_invitation_memories_lon",
+      "sha256": "ed8a0bd70ac2a3f429076a8c39d3c55c97dc883276fd758dd56d69473995c05c",
+      "size": 42992,
+      "width": 264,
+      "height": 338,
+      "sourceName": "icon_clearbonus_04"
+    },
+    {
+      "path": "friend_invitation_memories_lon/icon_clearbonus_04.png",
+      "bundleName": "campaign/friend_invitation_memories_lon",
       "sha256": "b0a499f566e2d3d6f88309d748cf599b0bb443513be9564ca4358899024604f5",
       "size": 42989,
       "width": 264,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_04-2"
     },
     {
-      "path": "friend_invitation_memories_lon/icon_clearbonus_05.png",
+      "path": "friend_invitation_memories_lon/icon_clearbonus_05-2.png",
       "bundleName": "campaign/friend_invitation_memories_lon",
       "sha256": "396e2099096dfd671774bb21cd72600aca57ca2e476d63954cff995bcc7bfae4",
       "size": 44008,
       "width": 264,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_05"
     },
     {
-      "path": "friend_invitation_memories_lon/bg_campaign_02.png",
+      "path": "friend_invitation_memories_lon/bg_campaign_02-2.png",
       "bundleName": "campaign/friend_invitation_memories_lon",
       "sha256": "85c8e638283485d2dfffac428fbda71bda55bfdb575edb17c91f041b18bd92fa",
       "size": 286335,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_02"
     },
     {
       "path": "friend_invitation_memories_lon/icon_clearbonus_06-2.png",
@@ -39857,44 +39932,49 @@
       "height": 336
     },
     {
-      "path": "friend_invitation_memories_lon/icon_clearbonus_03-2.png",
+      "path": "friend_invitation_memories_lon/icon_clearbonus_03.png",
       "bundleName": "campaign/friend_invitation_memories_lon",
       "sha256": "0da9b268c10a0916519eb1f61fe75e2fa05bcee1e6ee0c941ef951538fb2767d",
       "size": 26629,
       "width": 264,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_03-2"
     },
     {
-      "path": "friend_invitation_memories_lon/bg_campaign_02-2.png",
+      "path": "friend_invitation_memories_lon/bg_campaign_02.png",
       "bundleName": "campaign/friend_invitation_memories_lon",
       "sha256": "ba14c8fd2ba05e81116ee864f85ad8d3ce46d4105a532dceaeb7d07421685633",
       "size": 286272,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_02-2"
     },
     {
-      "path": "friend_invitation_memories_lon/icon_clearbonus_05-2.png",
+      "path": "friend_invitation_memories_lon/icon_clearbonus_05.png",
       "bundleName": "campaign/friend_invitation_memories_lon",
       "sha256": "0d3f4571364008ebe56b5e672e9829f42a7c0b304dd2040e4a01eccb9d9aff31",
       "size": 44005,
       "width": 264,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_05-2"
     },
     {
-      "path": "friend_invitation_memories_lon/icon_clearbonus_01-2.png",
+      "path": "friend_invitation_memories_lon/icon_clearbonus_01.png",
       "bundleName": "campaign/friend_invitation_memories_lon",
       "sha256": "0548166c8eff7c30804fe70b639758d453ff034b963cad61b5b21a813dfa4001",
       "size": 36487,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_01-2"
     },
     {
-      "path": "friend_invitation_memories_lon/bg_campaign_01-2.png",
+      "path": "friend_invitation_memories_lon/bg_campaign_01.png",
       "bundleName": "campaign/friend_invitation_memories_lon",
       "sha256": "ff53fef8479853bb7697ae274377cae349e38d927ae7281cdaeb2817be87d070",
       "size": 235978,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01-2"
     },
     {
       "path": "friend_invitation_memories_mmj/bg_campaign_02.png",
@@ -39905,12 +39985,13 @@
       "height": 928
     },
     {
-      "path": "friend_invitation_memories_mmj/bg_campaign_01.png",
+      "path": "friend_invitation_memories_mmj/bg_campaign_01-2.png",
       "bundleName": "campaign/friend_invitation_memories_mmj",
       "sha256": "aa3434db6ed965bfe492c45e04102b85b40178a35da394b3bbe8527c4ffe75c7",
       "size": 234947,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01"
     },
     {
       "path": "friend_invitation_memories_mmj/icon_clearbonus_02.png",
@@ -39921,12 +40002,13 @@
       "height": 336
     },
     {
-      "path": "friend_invitation_memories_mmj/icon_clearbonus_01.png",
+      "path": "friend_invitation_memories_mmj/icon_clearbonus_01-2.png",
       "bundleName": "campaign/friend_invitation_memories_mmj",
       "sha256": "a76a3d42d8c10e8a088472204f8dd04f1c311154a66ffdde6aee2ea4ea5c9e91",
       "size": 37524,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_01"
     },
     {
       "path": "friend_invitation_memories_mmj/icon_clearbonus_03.png",
@@ -39953,28 +40035,31 @@
       "height": 338
     },
     {
-      "path": "friend_invitation_memories_mmj/bg_campaign_01-2.png",
+      "path": "friend_invitation_memories_mmj/bg_campaign_01.png",
       "bundleName": "campaign/friend_invitation_memories_mmj",
       "sha256": "ff3f9a26c3ecfe30c29642db08dd089bfd99f19f57e9cb136b39df9dab855259",
       "size": 234871,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01-2"
     },
     {
-      "path": "friend_invitation_memories_mmj/icon_clearbonus_06.png",
+      "path": "friend_invitation_memories_mmj/icon_clearbonus_06-2.png",
       "bundleName": "campaign/friend_invitation_memories_mmj",
       "sha256": "2e1edc5ade5d5ff81482b406d4e8bc65c4692fa90ec65e8921db33b21fc3b27d",
       "size": 35158,
       "width": 272,
-      "height": 346
+      "height": 346,
+      "sourceName": "icon_clearbonus_06"
     },
     {
-      "path": "friend_invitation_memories_mmj/icon_clearbonus_01-2.png",
+      "path": "friend_invitation_memories_mmj/icon_clearbonus_01.png",
       "bundleName": "campaign/friend_invitation_memories_mmj",
       "sha256": "a12f7392100f48330b7daff4373c20d81b5ae5cf543c1c201674f3fff8353b8f",
       "size": 37498,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_01-2"
     },
     {
       "path": "friend_invitation_memories_mmj/icon_clearbonus_04-2.png",
@@ -40017,12 +40102,13 @@
       "height": 336
     },
     {
-      "path": "friend_invitation_memories_mmj/icon_clearbonus_06-2.png",
+      "path": "friend_invitation_memories_mmj/icon_clearbonus_06.png",
       "bundleName": "campaign/friend_invitation_memories_mmj",
       "sha256": "90bcd712b44bc58601972eecd22aefd70ae1f1aa7a8587f5b3cac703b8a24c23",
       "size": 35129,
       "width": 272,
-      "height": 346
+      "height": 346,
+      "sourceName": "icon_clearbonus_06-2"
     },
     {
       "path": "friend_invitation_memories_vbs/icon_clearbonus_04.png",
@@ -40033,12 +40119,13 @@
       "height": 338
     },
     {
-      "path": "friend_invitation_memories_vbs/icon_clearbonus_06.png",
+      "path": "friend_invitation_memories_vbs/icon_clearbonus_06-2.png",
       "bundleName": "campaign/friend_invitation_memories_vbs",
       "sha256": "2304d875cb16259e7d919ea76b1d14a9d09cd6dfd99e9f72b7965583cc252d8b",
       "size": 34022,
       "width": 272,
-      "height": 346
+      "height": 346,
+      "sourceName": "icon_clearbonus_06"
     },
     {
       "path": "friend_invitation_memories_vbs/icon_clearbonus_01.png",
@@ -40065,12 +40152,13 @@
       "height": 338
     },
     {
-      "path": "friend_invitation_memories_vbs/icon_clearbonus_05.png",
+      "path": "friend_invitation_memories_vbs/icon_clearbonus_05-2.png",
       "bundleName": "campaign/friend_invitation_memories_vbs",
       "sha256": "396e2099096dfd671774bb21cd72600aca57ca2e476d63954cff995bcc7bfae4",
       "size": 44008,
       "width": 264,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_05"
     },
     {
       "path": "friend_invitation_memories_vbs/icon_clearbonus_01-2.png",
@@ -40089,12 +40177,13 @@
       "height": 928
     },
     {
-      "path": "friend_invitation_memories_vbs/icon_clearbonus_02.png",
+      "path": "friend_invitation_memories_vbs/icon_clearbonus_02-2.png",
       "bundleName": "campaign/friend_invitation_memories_vbs",
       "sha256": "f4cccce3fb41e0410c4de2a48f83694655a78a655815bfb7af287e6b35fbe74b",
       "size": 28303,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_02"
     },
     {
       "path": "friend_invitation_memories_vbs/icon_clearbonus_04-2.png",
@@ -40105,12 +40194,13 @@
       "height": 338
     },
     {
-      "path": "friend_invitation_memories_vbs/icon_clearbonus_06-2.png",
+      "path": "friend_invitation_memories_vbs/icon_clearbonus_06.png",
       "bundleName": "campaign/friend_invitation_memories_vbs",
       "sha256": "66a030887ce398d781289e337fab78b660c0b074a9b6f690613f6a312f9351cf",
       "size": 33989,
       "width": 272,
-      "height": 346
+      "height": 346,
+      "sourceName": "icon_clearbonus_06-2"
     },
     {
       "path": "friend_invitation_memories_vbs/icon_clearbonus_03-2.png",
@@ -40121,20 +40211,22 @@
       "height": 338
     },
     {
-      "path": "friend_invitation_memories_vbs/icon_clearbonus_05-2.png",
+      "path": "friend_invitation_memories_vbs/icon_clearbonus_05.png",
       "bundleName": "campaign/friend_invitation_memories_vbs",
       "sha256": "0d3f4571364008ebe56b5e672e9829f42a7c0b304dd2040e4a01eccb9d9aff31",
       "size": 44005,
       "width": 264,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_05-2"
     },
     {
-      "path": "friend_invitation_memories_vbs/icon_clearbonus_02-2.png",
+      "path": "friend_invitation_memories_vbs/icon_clearbonus_02.png",
       "bundleName": "campaign/friend_invitation_memories_vbs",
       "sha256": "e4a3fa9570c79fd5dd1d0bfdb95942eab7b0ea1c24b3952263263806c1147eb6",
       "size": 28274,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_02-2"
     },
     {
       "path": "friend_invitation_memories_vbs/bg_campaign_02-2.png",
@@ -40153,28 +40245,31 @@
       "height": 928
     },
     {
-      "path": "friend_invitation_memories_wds/icon_clearbonus_05.png",
+      "path": "friend_invitation_memories_wds/icon_clearbonus_05-2.png",
       "bundleName": "campaign/friend_invitation_memories_wds",
       "sha256": "396e2099096dfd671774bb21cd72600aca57ca2e476d63954cff995bcc7bfae4",
       "size": 44008,
       "width": 264,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_05"
     },
     {
-      "path": "friend_invitation_memories_wds/icon_clearbonus_02.png",
+      "path": "friend_invitation_memories_wds/icon_clearbonus_02-2.png",
       "bundleName": "campaign/friend_invitation_memories_wds",
       "sha256": "f4cccce3fb41e0410c4de2a48f83694655a78a655815bfb7af287e6b35fbe74b",
       "size": 28303,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_02"
     },
     {
-      "path": "friend_invitation_memories_wds/icon_clearbonus_04.png",
+      "path": "friend_invitation_memories_wds/icon_clearbonus_04-2.png",
       "bundleName": "campaign/friend_invitation_memories_wds",
       "sha256": "c97079347267b66bd0530850a9ab76fc3ca81cd58e23db9688c7cfb0cbfc19ea",
       "size": 43744,
       "width": 264,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_04"
     },
     {
       "path": "friend_invitation_memories_wds/icon_clearbonus_03.png",
@@ -40185,12 +40280,13 @@
       "height": 338
     },
     {
-      "path": "friend_invitation_memories_wds/icon_clearbonus_06.png",
+      "path": "friend_invitation_memories_wds/icon_clearbonus_06-2.png",
       "bundleName": "campaign/friend_invitation_memories_wds",
       "sha256": "b2bf7213821dc53f6f36ad9b1c777dc1a4481b0e8f944d04cab4bbbb3940637b",
       "size": 33602,
       "width": 272,
-      "height": 346
+      "height": 346,
+      "sourceName": "icon_clearbonus_06"
     },
     {
       "path": "friend_invitation_memories_wds/bg_campaign_02.png",
@@ -40209,20 +40305,22 @@
       "height": 336
     },
     {
-      "path": "friend_invitation_memories_wds/bg_campaign_01.png",
+      "path": "friend_invitation_memories_wds/bg_campaign_01-2.png",
       "bundleName": "campaign/friend_invitation_memories_wds",
       "sha256": "5b4364bd86e4be169c3327a1b3a9379899ae9a21ebb05a268ab1604a64f68efd",
       "size": 259290,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01"
     },
     {
-      "path": "friend_invitation_memories_wds/icon_clearbonus_02-2.png",
+      "path": "friend_invitation_memories_wds/icon_clearbonus_02.png",
       "bundleName": "campaign/friend_invitation_memories_wds",
       "sha256": "e4a3fa9570c79fd5dd1d0bfdb95942eab7b0ea1c24b3952263263806c1147eb6",
       "size": 28274,
       "width": 386,
-      "height": 336
+      "height": 336,
+      "sourceName": "icon_clearbonus_02-2"
     },
     {
       "path": "friend_invitation_memories_wds/icon_clearbonus_01-2.png",
@@ -40233,28 +40331,31 @@
       "height": 336
     },
     {
-      "path": "friend_invitation_memories_wds/icon_clearbonus_04-2.png",
+      "path": "friend_invitation_memories_wds/icon_clearbonus_04.png",
       "bundleName": "campaign/friend_invitation_memories_wds",
       "sha256": "4f4a35d11ac6ff6ea52e9ccf0c08c014483d88d873b9ee3bfc8af6eae264b6ba",
       "size": 43741,
       "width": 264,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_04-2"
     },
     {
-      "path": "friend_invitation_memories_wds/icon_clearbonus_05-2.png",
+      "path": "friend_invitation_memories_wds/icon_clearbonus_05.png",
       "bundleName": "campaign/friend_invitation_memories_wds",
       "sha256": "0d3f4571364008ebe56b5e672e9829f42a7c0b304dd2040e4a01eccb9d9aff31",
       "size": 44005,
       "width": 264,
-      "height": 338
+      "height": 338,
+      "sourceName": "icon_clearbonus_05-2"
     },
     {
-      "path": "friend_invitation_memories_wds/bg_campaign_01-2.png",
+      "path": "friend_invitation_memories_wds/bg_campaign_01.png",
       "bundleName": "campaign/friend_invitation_memories_wds",
       "sha256": "b14ef028ef33c6820f088266db42b369742117fa22653c568c1843acb6bd9580",
       "size": 259201,
       "width": 1872,
-      "height": 928
+      "height": 928,
+      "sourceName": "bg_campaign_01-2"
     },
     {
       "path": "friend_invitation_memories_wds/icon_clearbonus_03-2.png",
@@ -40265,12 +40366,13 @@
       "height": 338
     },
     {
-      "path": "friend_invitation_memories_wds/icon_clearbonus_06-2.png",
+      "path": "friend_invitation_memories_wds/icon_clearbonus_06.png",
       "bundleName": "campaign/friend_invitation_memories_wds",
       "sha256": "19ba117649aea74b3ef418105db2e068986c76fd1bfe6dd845ae73d3d7361b16",
       "size": 33586,
       "width": 272,
-      "height": 346
+      "height": 346,
+      "sourceName": "icon_clearbonus_06-2"
     },
     {
       "path": "friend_invitation_memories_wds/bg_campaign_02-2.png",
@@ -40281,20 +40383,22 @@
       "height": 928
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_04.png",
+      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_04-2.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "76cd15fc4082155a4c21b76d7f1c968e9a9d9e031fbc17a2b326f238620d04a5",
       "size": 34178,
       "width": 320,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_04"
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_05.png",
+      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_05-2.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "074bd97f8b258acb1855031e5587fcffb67e82991122d44724580941d58aede7",
       "size": 40596,
       "width": 400,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_05"
     },
     {
       "path": "friend_invitation_pre_3rd_anniv/FOT-RodinNTLGPro-DB SDF_Base Atlas.png",
@@ -40313,44 +40417,49 @@
       "height": 76
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/bg_campaign_01.png",
+      "path": "friend_invitation_pre_3rd_anniv/bg_campaign_01-2.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "c36ddcc40e19c128cddb8fc1bdd5db9c9a75a746098d799f581c500c7511bf31",
       "size": 342436,
       "width": 1704,
-      "height": 824
+      "height": 824,
+      "sourceName": "bg_campaign_01"
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_01.png",
+      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_01-2.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "ec50f3d7fc48dd3724f04f4e210d6e62524b8e6265c672e7582ccf9ff26f378e",
       "size": 37052,
       "width": 352,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_01"
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_03.png",
+      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_03-2.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "08142adf3f273942d99fabe2249c6d89a20b6f4b315f02f81d293d58e453b4d4",
       "size": 29079,
       "width": 320,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_03"
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_01_2.png",
+      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_01_2-2.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "c1451e625867bb942efd97260f5f22331664b115ef8abdf3b9b0891632711bbf",
       "size": 39624,
       "width": 352,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_01_2"
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_04-2.png",
+      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_04.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "e3d04a11400b54bf247ae42c7c636412ab41e8f7f3a193ebe454efece29d79cb",
       "size": 34114,
       "width": 320,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_04-2"
     },
     {
       "path": "friend_invitation_pre_3rd_anniv/ptn_dot_S_gr.png",
@@ -40361,20 +40470,22 @@
       "height": 36
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/text_story.png",
+      "path": "friend_invitation_pre_3rd_anniv/text_story-2.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "6e9d0fccf35dad0ad22a232bb26f2ad7e5cd2b2635ed2228a4e0928cfa55b979",
       "size": 7855,
       "width": 319,
-      "height": 76
+      "height": 76,
+      "sourceName": "text_story"
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_05-2.png",
+      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_05.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "21aebf3e130234e9b5a937135a6d4a9be4781663f2bbb3cfcfe6993d82277c84",
       "size": 40568,
       "width": 400,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_05-2"
     },
     {
       "path": "friend_invitation_pre_3rd_anniv/badge_wh.png",
@@ -40401,36 +40512,40 @@
       "height": 76
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_03-2.png",
+      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_03.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "b4adb90a63634281bfee42efa0729246c68411138e2bb9e8a0f73bd078656c0f",
       "size": 29009,
       "width": 320,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_03-2"
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/bg_campaign_02.png",
+      "path": "friend_invitation_pre_3rd_anniv/bg_campaign_02-2.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "173d7c6258ec001a1818da4dc49a6f19fcdc5bea802332c8a1841eb540176094",
       "size": 364190,
       "width": 1704,
-      "height": 824
+      "height": 824,
+      "sourceName": "bg_campaign_02"
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/bg_campaign_01-2.png",
+      "path": "friend_invitation_pre_3rd_anniv/bg_campaign_01.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "0401f9c203c73d48b2aa509b85741c0c02ae3ee0198e6f9666539b430f51eb94",
       "size": 342376,
       "width": 1704,
-      "height": 824
+      "height": 824,
+      "sourceName": "bg_campaign_01-2"
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/text_story-2.png",
+      "path": "friend_invitation_pre_3rd_anniv/text_story.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "2a629ac3a53e1c93c7118af95a8a9556062e728a6b91703c8c5b27108cb8e974",
       "size": 7664,
       "width": 320,
-      "height": 76
+      "height": 76,
+      "sourceName": "text_story-2"
     },
     {
       "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_02.png",
@@ -40441,20 +40556,22 @@
       "height": 344
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_01_2-2.png",
+      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_01_2.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "6b3e5bf9a927bc93b6925372359ab84b95cca2af7026466ebd4867c253712658",
       "size": 39554,
       "width": 352,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_01_2-2"
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_01-2.png",
+      "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_01.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "0dc3931e42b023417654bf0f0d5e6de91e21f88392333f6b9103d96a4f347b1c",
       "size": 36989,
       "width": 352,
-      "height": 344
+      "height": 344,
+      "sourceName": "icon_clearbonus_01-2"
     },
     {
       "path": "friend_invitation_pre_3rd_anniv/ptn_dot_S_gr-2.png",
@@ -40465,12 +40582,13 @@
       "height": 36
     },
     {
-      "path": "friend_invitation_pre_3rd_anniv/bg_campaign_02-2.png",
+      "path": "friend_invitation_pre_3rd_anniv/bg_campaign_02.png",
       "bundleName": "campaign/friend_invitation_pre_3rd_anniv",
       "sha256": "4fec87a898a9491dc2caf665f517210556765801c802acccbc8624e08c843fcf",
       "size": 364133,
       "width": 1704,
-      "height": 824
+      "height": 824,
+      "sourceName": "bg_campaign_02-2"
     },
     {
       "path": "friend_invitation_pre_3rd_anniv/icon_clearbonus_02-2.png",
